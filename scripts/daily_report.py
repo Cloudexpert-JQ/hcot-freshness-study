@@ -89,8 +89,11 @@ def main():
 
     # --- run health ---
     lines += ["## Run health (last 24 h)", ""]
-    status = "OK" if len(window) >= EXPECTED_PER_DAY - 1 else "**MISSING RUNS**"
-    lines.append(f"- Rescans: {len(window)} of {EXPECTED_PER_DAY} expected — {status}")
+    # On the first day, fewer than 6 slots have passed since bootstrap.
+    hours = min(24.0, (now - base_t).total_seconds() / 3600)
+    expected = max(1, min(EXPECTED_PER_DAY, int(hours // 4)))
+    status = "OK" if len(window) >= expected - 1 else "**MISSING RUNS**"
+    lines.append(f"- Rescans: {len(window)} of {expected} expected — {status}")
     for r in window:
         lines.append(f"  - {r['run_utc']}: {len(r['findings'])} findings, {len(r['errors'])} scan errors; {db_label(r['db'])}")
     if not window:

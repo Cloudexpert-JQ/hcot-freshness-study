@@ -5,6 +5,7 @@ has moved to a new digest (the publisher rebuilt it). Anonymous access only.
 """
 import json
 import re
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -50,17 +51,25 @@ def _token(www_auth, repo):
 def _get(host, repo, ver, accept=ACCEPT):
     url = f"https://{host}/v2/{repo}/manifests/{ver}"
     headers = {"Accept": accept}
-    for attempt in range(2):
+    authed, backoff = False, 2
+    for attempt in range(7):
         req = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.headers.get("Docker-Content-Digest"), r.headers.get_content_type(), r.read()
         except urllib.error.HTTPError as e:
             auth = e.headers.get("WWW-Authenticate", "")
-            if e.code == 401 and attempt == 0 and auth.lower().startswith("bearer"):
+            if e.code == 401 and not authed and auth.lower().startswith("bearer"):
                 headers["Authorization"] = "Bearer " + _token(auth[len("bearer "):], repo)
+                authed = True
+                continue
+            if e.code in (429, 502, 503) and attempt < 6:  # registry rate limit: wait and retry
+                ra = e.headers.get("Retry-After", "")
+                time.sleep(min(int(ra), 60) if ra.isdigit() else backoff)
+                backoff = min(backoff * 2, 60)
                 continue
             raise
+    raise RuntimeError("unreachable")
 
 
 def resolve(ref, os_="linux", arch="amd64"):

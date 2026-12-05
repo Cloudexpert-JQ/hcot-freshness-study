@@ -4,6 +4,7 @@ A moved tag means the publisher shipped a rebuilt image; the pinned digest
 (what a team approved and is still running) does not change.
 """
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -25,6 +26,7 @@ def main():
         except Exception as e:
             row["error"] = str(e)[:200]
         rows.append(row)
+        time.sleep(1)  # stay under anonymous registry rate limits
     write_json(DRIFT / f"{now:%Y-%m-%d}.json", {"checked_utc": iso(now), "images": rows})
     print(f"moved: {sum(1 for r in rows if r.get('moved'))}/{len(rows)}, errors: {sum(1 for r in rows if 'error' in r)}")
     return 0
