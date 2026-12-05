@@ -4,7 +4,7 @@ Study day 0.0 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / 
 
 ## Run health (last 24 h)
 
-- Rescans: 1 of 6 expected — **MISSING RUNS**
+- Rescans: 1 of 1 expected — OK
   - 2026-12-05T05:12:54Z: 66727 findings, 0 scan errors; trivy DB 2026-12-05T01:01, grype DB 2026-12-04T06:21
 
 ## Findings on unchanged images
@@ -26,6 +26,6 @@ Study day 0.0 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / 
 ## Upstream tags
 
 - Tag now points to a newer image than the pinned one: 0/61
-- Tag lookups failed: 6
+- Tag lookups failed: 0
 
 _Automated report. Counts are computed by scripts/daily_report.py from the committed data._

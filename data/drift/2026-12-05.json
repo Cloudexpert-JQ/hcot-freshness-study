@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-05T05:19:31Z",
+  "checked_utc": "2026-12-05T05:20:53Z",
   "images": [
     {
       "current": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
@@ -65,14 +65,16 @@
       "tag_ref": "public.ecr.aws/docker/library/almalinux:9"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:cb6e4d3f6b5e15d4cec299213a9db84b979305b5d6d71695dd9e72cd1d21c33b",
       "id": "oraclelinux-9",
+      "moved": false,
       "pinned": "sha256:cb6e4d3f6b5e15d4cec299213a9db84b979305b5d6d71695dd9e72cd1d21c33b",
       "tag_ref": "public.ecr.aws/docker/library/oraclelinux:9"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:7c63468daf71fdc5bda3699cd483b169bb995b5137265d5ffe8f04e2ce87fbb8",
       "id": "fedora-42",
+      "moved": false,
       "pinned": "sha256:7c63468daf71fdc5bda3699cd483b169bb995b5137265d5ffe8f04e2ce87fbb8",
       "tag_ref": "public.ecr.aws/docker/library/fedora:42"
     },
@@ -161,8 +163,9 @@
       "tag_ref": "public.ecr.aws/docker/library/eclipse-temurin:17-jdk"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:11278cafbf751f443b516c977f5bc6c88da86e32b386a57323a9cf3137f56b0b",
       "id": "ruby-3.4-slim",
+      "moved": false,
       "pinned": "sha256:11278cafbf751f443b516c977f5bc6c88da86e32b386a57323a9cf3137f56b0b",
       "tag_ref": "public.ecr.aws/docker/library/ruby:3.4-slim"
     },
@@ -209,8 +212,9 @@
       "tag_ref": "public.ecr.aws/docker/library/nginx:mainline-alpine"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:98fa7a33501c7d2e51be022bacb570b45fbe6c808d4caeaf9cfb6197cc105d4f",
       "id": "httpd-2.4",
+      "moved": false,
       "pinned": "sha256:98fa7a33501c7d2e51be022bacb570b45fbe6c808d4caeaf9cfb6197cc105d4f",
       "tag_ref": "public.ecr.aws/docker/library/httpd:2.4"
     },
@@ -306,14 +310,16 @@
       "tag_ref": "public.ecr.aws/docker/library/caddy:2"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
       "id": "registry-2",
+      "moved": false,
       "pinned": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
       "tag_ref": "public.ecr.aws/docker/library/registry:2"
     },
     {
-      "error": "HTTP Error 429: Too Many Requests",
+      "current": "sha256:c0e9307f299de9b16f1054f7b7b85a5e7d11aacde727252d2a0eb41f7210a3c3",
       "id": "wordpress-php8.3",
+      "moved": false,
       "pinned": "sha256:c0e9307f299de9b16f1054f7b7b85a5e7d11aacde727252d2a0eb41f7210a3c3",
       "tag_ref": "public.ecr.aws/docker/library/wordpress:php8.3-apache"
     },
