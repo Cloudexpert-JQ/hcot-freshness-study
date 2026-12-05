@@ -1,0 +1,35 @@
+name: Bootstrap (day 0)
+
+# Run once by hand: pins every image in images.txt to its linux/amd64 digest,
+# stores SBOMs and the day-0 scans. Refuses to run again unless "force" is set.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Overwrite an existing day-0 record (restarts the study)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bootstrap
+  cancel-in-progress: false
+
+jobs:
+  bootstrap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - name: Check out (plain git, no third-party actions)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Install pinned scanners (checksum-verified)
+        run: bash scripts/install_tools.sh
+      - name: Pin images, record SBOMs and day-0 scans
+        run: python3 scripts/bootstrap.py ${{ inputs.force && '--force' || '' }}
+      - name: Commit day-0 record
+        run: |
+          bash scripts/commit_push.sh "day 0 - pin images, SBOMs, baseline scans" data/images.lock.json data/sbom data/day0

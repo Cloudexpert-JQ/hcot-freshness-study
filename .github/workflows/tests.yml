@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+    paths: ["scripts/**", "tests/**", ".github/workflows/tests.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out (plain git, no third-party actions)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Unit tests (stdlib only)
+        run: python3 -m unittest discover -s tests -v

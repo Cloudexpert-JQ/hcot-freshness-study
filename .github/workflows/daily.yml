@@ -1,0 +1,43 @@
+name: Daily report
+
+on:
+  schedule:
+    - cron: "47 12 * * *"   # 12:47 UTC = 6:47 a.m. Central (standard time), after the 12:17 rescan
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out (plain git, no third-party actions)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Check whether upstream tags moved
+        run: python3 scripts/drift.py
+      - name: Build the report
+        run: python3 scripts/daily_report.py
+      - name: Commit report
+        run: bash scripts/commit_push.sh "daily report $(date -u +%Y-%m-%d)" data/drift reports
+      - name: Post the report as a comment on the "Daily study report" issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create daily-report --color 0E8A16 --description "Automated daily study report" --force >/dev/null
+          n=$(gh issue list --label daily-report --state open --json number -q '.[0].number')
+          if [ -z "$n" ]; then
+            url=$(gh issue create --title "Daily study report" --label daily-report \
+                  --body "One comment per day from the Daily report workflow. Full reports: reports/daily/.")
+            n="${url##*/}"
+          fi
+          gh issue comment "$n" --body-file reports/latest.md

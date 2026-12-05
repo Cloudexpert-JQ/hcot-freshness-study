@@ -1,0 +1,30 @@
+name: Rescan (every 4 hours)
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"   # 00:17, 04:17, ... UTC; GitHub may start scheduled runs late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rescan
+  cancel-in-progress: false
+
+jobs:
+  rescan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out (plain git, no third-party actions)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Install pinned scanners (checksum-verified)
+        run: bash scripts/install_tools.sh
+      - name: Rescan the pinned SBOMs with current vulnerability data
+        run: python3 scripts/scan.py
+      - name: Commit results
+        if: always()
+        run: bash scripts/commit_push.sh "rescan $(date -u +%Y-%m-%dT%H:%MZ)" data/runs
