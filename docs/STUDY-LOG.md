@@ -1,0 +1,15 @@
+# Study log
+
+Operational events that affect the data, recorded as they happen (UTC).
+The commit history of this file shows when each entry was written.
+
+| Time (UTC) | Event | Effect on data |
+|---|---|---|
+| 2026-12-05 04:51 | Code and workflows pushed; Tests green. | — |
+| 2026-12-05 04:52–05:12 | Bootstrap (day 0): 61/61 images pinned to linux/amd64 digests, 0 failures. Trivy DB 2026-12-05 01:01; Grype DB 2026-12-04 06:21. | Day-0 baseline = `data/day0/sbom-scan.json.gz`. |
+| 2026-12-05 05:12 | First rescan (manual), to test the full cycle. | Extra run, same DBs as day 0. |
+| 2026-12-05 05:19 | First daily report (manual). 6 of 61 upstream-tag lookups failed with HTTP 429 from ECR Public. | Tag-drift data for 2026-12-05 05:19 incomplete. |
+| 2026-12-05 05:20 | Fix: registry client retries 429/502/503 with backoff; tag checks throttled to 1/s; day-0 report scales expected run count. Report re-run: 0 lookup failures. Issue #1 has two comments for this date. | Drift for 2026-12-05 complete after re-run. |
+| 2026-12-05 08:17, 12:17 | Scheduled rescans did not start; Daily report 12:47 did not start. All workflows showed state "active". Likely initial delay in GitHub registering new schedules (cause not confirmed). | Two 4-hour slots and one daily report missing. |
+| 2026-12-05 16:04 | Manual rescan to cover the gap. | Extra run. |
+| 2026-12-05 17:13 | First scheduled rescan (16:17 slot, started ~56 min late). Scheduler working from here. | Run times in the data are actual start times, not slot times. |
