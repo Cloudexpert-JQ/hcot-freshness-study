@@ -164,3 +164,35 @@ class Cycle(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Due(unittest.TestCase):
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        (self.root / "data/runs/2026-12-06").mkdir(parents=True)
+        (self.root / "data/images.lock.json").write_text("{}")
+        (self.root / "data/runs/2026-12-06/1329Z.json.gz").write_bytes(b"")
+        (self.root / "reports/daily").mkdir(parents=True)
+        (self.root / "reports/daily/2026-12-05.md").write_text("x")
+
+    def tearDown(self):
+        shutil.rmtree(self.root)
+
+    def due(self, job, now, event="schedule"):
+        env = dict(os.environ, STUDY_ROOT=str(self.root), STUDY_NOW=now, GITHUB_EVENT_NAME=event)
+        env.pop("GITHUB_OUTPUT", None)
+        r = subprocess.run([sys.executable, str(REPO / "scripts/due.py"), job], env=env,
+                           capture_output=True, text=True)
+        return r.stdout.strip()
+
+    def test_rescan(self):
+        self.assertEqual(self.due("rescan", "2026-12-06T15:17:00Z"), "due=false")
+        self.assertEqual(self.due("rescan", "2026-12-06T17:10:00Z"), "due=true")
+        self.assertEqual(self.due("rescan", "2026-12-06T15:17:00Z", "workflow_dispatch"), "due=true")
+
+    def test_daily(self):
+        self.assertEqual(self.due("daily", "2026-12-06T11:47:00Z"), "due=false")   # yesterday exists
+        self.assertEqual(self.due("daily", "2026-12-06T12:47:00Z"), "due=true")    # today missing
+        (self.root / "reports/daily/2026-12-06.md").write_text("x")
+        self.assertEqual(self.due("daily", "2026-12-06T13:47:00Z"), "due=false")
+        self.assertEqual(self.due("daily", "2026-12-08T03:47:00Z"), "due=true")    # catch up 12-07

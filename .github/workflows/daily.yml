@@ -2,7 +2,9 @@ name: Daily report
 
 on:
   schedule:
-    - cron: "47 12 * * *"   # 12:47 UTC = 6:47 a.m. Central (standard time), after the 12:17 rescan
+    # Hourly attempts; scripts/due.py runs the report once per UTC day, from 12:00 UTC
+    # (6 a.m. Central), and catches up a missed day. GitHub drops scheduled runs.
+    - cron: "47 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,13 +24,20 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Is a report due?
+        id: due
+        run: python3 scripts/due.py daily
       - name: Check whether upstream tags moved
+        if: steps.due.outputs.due == 'true'
         run: python3 scripts/drift.py
       - name: Build the report
+        if: steps.due.outputs.due == 'true'
         run: python3 scripts/daily_report.py
       - name: Commit report
+        if: steps.due.outputs.due == 'true'
         run: bash scripts/commit_push.sh "daily report $(date -u +%Y-%m-%d)" data/drift reports
       - name: Post the report as a comment on the "Daily study report" issue
+        if: steps.due.outputs.due == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
