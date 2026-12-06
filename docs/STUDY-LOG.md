@@ -17,3 +17,4 @@ The commit history of this file shows when each entry was written.
 | 2026-12-06 15:50 | Fix: rescan and daily workflows now triggered hourly; `scripts/due.py` lets a rescan proceed only if ≥3 h 40 min since the last one, and the daily report once per UTC day from 12:00 UTC (with catch-up of a missed day). | Intended cadence unchanged (4 h / daily); fewer dropped slots. |
 | 2026-12-06 15:50–17:57 | None of the hourly scheduled triggers (16:17–17:47) started. Rescan dispatched by hand at 17:57. | Confirms GitHub's schedule cannot be relied on for this repo. |
 | 2026-12-06 18:30 | Workflows take a `force` input; dispatches without it follow the same due rules as scheduled runs, so an outside hourly scheduler can trigger them safely. | Outside trigger added (see next entry when live). |
+| 2026-12-06 17:57, 22:00 | Rescans dispatched by hand (no scheduled or outside trigger had started one). Both succeeded. | Manual runs, at the intended 4-hour spacing. |
