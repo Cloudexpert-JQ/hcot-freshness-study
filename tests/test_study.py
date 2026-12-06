@@ -178,8 +178,8 @@ class Due(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.root)
 
-    def due(self, job, now, event="schedule"):
-        env = dict(os.environ, STUDY_ROOT=str(self.root), STUDY_NOW=now, GITHUB_EVENT_NAME=event)
+    def due(self, job, now, force="false"):
+        env = dict(os.environ, STUDY_ROOT=str(self.root), STUDY_NOW=now, FORCE=force)
         env.pop("GITHUB_OUTPUT", None)
         r = subprocess.run([sys.executable, str(REPO / "scripts/due.py"), job], env=env,
                            capture_output=True, text=True)
@@ -188,7 +188,7 @@ class Due(unittest.TestCase):
     def test_rescan(self):
         self.assertEqual(self.due("rescan", "2026-12-06T15:17:00Z"), "due=false")
         self.assertEqual(self.due("rescan", "2026-12-06T17:10:00Z"), "due=true")
-        self.assertEqual(self.due("rescan", "2026-12-06T15:17:00Z", "workflow_dispatch"), "due=true")
+        self.assertEqual(self.due("rescan", "2026-12-06T15:17:00Z", "true"), "due=true")
 
     def test_daily(self):
         self.assertEqual(self.due("daily", "2026-12-06T11:47:00Z"), "due=false")   # yesterday exists

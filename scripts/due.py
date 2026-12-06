@@ -3,7 +3,8 @@
 GitHub starts scheduled workflows late or drops them under load (observed
 Dec 5-6, 2026: several 4-hour slots missed, daily report ~8 h late). The
 workflows are therefore triggered every hour and this script lets a run
-proceed only when work is due. Manual runs (workflow_dispatch) always proceed.
+proceed only when work is due. A dispatch with force=true always proceeds;
+an outside scheduler dispatches without force, so the same due rules apply.
 
 Usage: due.py rescan|daily   -> prints due=true/false (and appends to $GITHUB_OUTPUT)
 """
@@ -48,7 +49,7 @@ def daily_due(now):
 def main():
     job = sys.argv[1]
     now = utcnow()
-    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    if os.environ.get("FORCE", "").lower() == "true":
         due = True
     else:
         due = rescan_due(now) if job == "rescan" else daily_due(now)

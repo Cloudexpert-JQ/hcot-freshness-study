@@ -5,7 +5,12 @@ on:
     # Hourly attempts; scripts/due.py lets a run work only when 4 h have passed
     # since the last rescan. GitHub starts scheduled runs late or drops them.
     - cron: "17 * * * *"
-  workflow_dispatch:
+  workflow_dispatch:   # also called hourly by an outside scheduler (see docs/STUDY-LOG.md)
+    inputs:
+      force:
+        description: "Run even if not due"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,6 +30,8 @@ jobs:
         run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - name: Is a rescan due?
         id: due
+        env:
+          FORCE: ${{ inputs.force }}
         run: python3 scripts/due.py rescan
       - name: Install pinned scanners (checksum-verified)
         if: steps.due.outputs.due == 'true'

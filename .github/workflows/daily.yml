@@ -5,7 +5,12 @@ on:
     # Hourly attempts; scripts/due.py runs the report once per UTC day, from 12:00 UTC
     # (6 a.m. Central), and catches up a missed day. GitHub drops scheduled runs.
     - cron: "47 * * * *"
-  workflow_dispatch:
+  workflow_dispatch:   # also called hourly by an outside scheduler (see docs/STUDY-LOG.md)
+    inputs:
+      force:
+        description: "Run even if not due"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +31,8 @@ jobs:
         run: git clone -q --depth 20 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - name: Is a report due?
         id: due
+        env:
+          FORCE: ${{ inputs.force }}
         run: python3 scripts/due.py daily
       - name: Check whether upstream tags moved
         if: steps.due.outputs.due == 'true'
