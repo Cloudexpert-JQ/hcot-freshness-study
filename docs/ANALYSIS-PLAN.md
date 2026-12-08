@@ -40,3 +40,14 @@ Changes to this plan after data collection will be listed at the end with reason
 Public images only, not production; linux/amd64; two scanners; about one month;
 scanner findings are scanner claims, not confirmed exploitability; GitHub
 scheduling delays.
+
+## Changes after data collection started
+
+- **2026-12-08 (added after seeing data).** Between the 2026-12-07 12:42 and
+  2026-12-08 12:42 rescans, Trivy reported 2,222 new findings (severity UNKNOWN) and
+  a newly available fix on 6,601 existing findings, all on the Debian package
+  `linux-libc-dev` (Linux kernel headers) in Debian-based images. Kernel
+  vulnerabilities generally do not apply inside a container, which uses the host's
+  kernel. Every measure will therefore be reported twice: with all findings, and
+  excluding kernel packages (`linux-libc-dev`, `linux-headers-*`, `kernel-headers`).
+  Reason: one package's data update should not dominate the freshness result.
