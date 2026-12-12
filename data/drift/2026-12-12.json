@@ -1,0 +1,432 @@
+{
+  "checked_utc": "2026-12-12T14:41:55Z",
+  "images": [
+    {
+      "current": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "id": "ubuntu-24.04",
+      "moved": false,
+      "pinned": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486",
+      "tag_ref": "public.ecr.aws/docker/library/ubuntu:24.04"
+    },
+    {
+      "current": "sha256:b682e31336cc8e0a73ed91ab32b7a95e32591c5ff09994490a20accf9b3600f9",
+      "id": "ubuntu-22.04",
+      "moved": false,
+      "pinned": "sha256:b682e31336cc8e0a73ed91ab32b7a95e32591c5ff09994490a20accf9b3600f9",
+      "tag_ref": "public.ecr.aws/docker/library/ubuntu:22.04"
+    },
+    {
+      "current": "sha256:1c2fd3096624441883bc13fd646c376664b3ee8a990fde0f6246e567349512e9",
+      "id": "debian-13",
+      "moved": false,
+      "pinned": "sha256:1c2fd3096624441883bc13fd646c376664b3ee8a990fde0f6246e567349512e9",
+      "tag_ref": "public.ecr.aws/docker/library/debian:13"
+    },
+    {
+      "current": "sha256:bcaa875e17c4f1b71b5713e1ae5ae9ae71d1c4613ddd356fce7a6f5c27b6a82e",
+      "id": "debian-12",
+      "moved": false,
+      "pinned": "sha256:bcaa875e17c4f1b71b5713e1ae5ae9ae71d1c4613ddd356fce7a6f5c27b6a82e",
+      "tag_ref": "public.ecr.aws/docker/library/debian:12"
+    },
+    {
+      "current": "sha256:311f7a192fd9a92b165a86b32fa3aae9005b11849bfb1db2d4fd784559ee464f",
+      "id": "debian-12-slim",
+      "moved": false,
+      "pinned": "sha256:311f7a192fd9a92b165a86b32fa3aae9005b11849bfb1db2d4fd784559ee464f",
+      "tag_ref": "public.ecr.aws/docker/library/debian:12-slim"
+    },
+    {
+      "current": "sha256:9db2934886712d877c932e07249c75a59e6ca27adfbccc05261987a17bef2d63",
+      "id": "alpine-3.22",
+      "moved": false,
+      "pinned": "sha256:9db2934886712d877c932e07249c75a59e6ca27adfbccc05261987a17bef2d63",
+      "tag_ref": "public.ecr.aws/docker/library/alpine:3.22"
+    },
+    {
+      "current": "sha256:2d8a11041a92082ba21e364dec73559ce44f1de69b60fa68315f6d3774e59117",
+      "id": "alpine-3.21",
+      "moved": false,
+      "pinned": "sha256:2d8a11041a92082ba21e364dec73559ce44f1de69b60fa68315f6d3774e59117",
+      "tag_ref": "public.ecr.aws/docker/library/alpine:3.21"
+    },
+    {
+      "current": "sha256:cdee8dfdcc1859f9af250461dcae88bdb1a76bf0fa9c5ec6188755b0f131c040",
+      "id": "amazonlinux-2023",
+      "moved": true,
+      "pinned": "sha256:d72aeffe13d48b25be35854895dfacf33b42b5d308e92f626b356199be96f951",
+      "tag_ref": "public.ecr.aws/docker/library/amazonlinux:2023"
+    },
+    {
+      "current": "sha256:1a53e1f464e0c45e33fa151792506425d07daed052ede38b106a3926f1a73019",
+      "id": "almalinux-9",
+      "moved": false,
+      "pinned": "sha256:1a53e1f464e0c45e33fa151792506425d07daed052ede38b106a3926f1a73019",
+      "tag_ref": "public.ecr.aws/docker/library/almalinux:9"
+    },
+    {
+      "current": "sha256:7bb070df11c7868cd85f00abab5cf82f4c286875c8ea0f51e195ac38e8ae3088",
+      "id": "oraclelinux-9",
+      "moved": true,
+      "pinned": "sha256:cb6e4d3f6b5e15d4cec299213a9db84b979305b5d6d71695dd9e72cd1d21c33b",
+      "tag_ref": "public.ecr.aws/docker/library/oraclelinux:9"
+    },
+    {
+      "current": "sha256:7c63468daf71fdc5bda3699cd483b169bb995b5137265d5ffe8f04e2ce87fbb8",
+      "id": "fedora-42",
+      "moved": false,
+      "pinned": "sha256:7c63468daf71fdc5bda3699cd483b169bb995b5137265d5ffe8f04e2ce87fbb8",
+      "tag_ref": "public.ecr.aws/docker/library/fedora:42"
+    },
+    {
+      "current": "sha256:66a6306db78bf2dbf3487f293aa8d6990d8e506fdffab9cc43fe422becf886e4",
+      "id": "busybox-1.37",
+      "moved": false,
+      "pinned": "sha256:66a6306db78bf2dbf3487f293aa8d6990d8e506fdffab9cc43fe422becf886e4",
+      "tag_ref": "public.ecr.aws/docker/library/busybox:1.37"
+    },
+    {
+      "current": "sha256:e123d49d13f666b842ae2b925bf30703910481c67c89edc0a6b42e09d2b2168d",
+      "id": "python-3.13-slim",
+      "moved": false,
+      "pinned": "sha256:e123d49d13f666b842ae2b925bf30703910481c67c89edc0a6b42e09d2b2168d",
+      "tag_ref": "public.ecr.aws/docker/library/python:3.13-slim"
+    },
+    {
+      "current": "sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217",
+      "id": "python-3.12-slim",
+      "moved": false,
+      "pinned": "sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217",
+      "tag_ref": "public.ecr.aws/docker/library/python:3.12-slim"
+    },
+    {
+      "current": "sha256:6bc28f6cfba85a85d34966da658f646347947ed5b8d39bfc66360dc7c4ea19fd",
+      "id": "python-3.13-alpine",
+      "moved": true,
+      "pinned": "sha256:d76f585fb0d5107dd47143da5e61554fd9cae656a30f3470f815cb8475769b6a",
+      "tag_ref": "public.ecr.aws/docker/library/python:3.13-alpine"
+    },
+    {
+      "current": "sha256:631acd64e92a5dab57dd4e3bfcb2357b5483647f4eb54bd6a1472a49254214c4",
+      "id": "python-3.12",
+      "moved": false,
+      "pinned": "sha256:631acd64e92a5dab57dd4e3bfcb2357b5483647f4eb54bd6a1472a49254214c4",
+      "tag_ref": "public.ecr.aws/docker/library/python:3.12"
+    },
+    {
+      "current": "sha256:7d44e1134e45410e9d513b5b0ca605e0d5b2140eee40fcf77e85f3dded87e4ce",
+      "id": "node-22-slim",
+      "moved": true,
+      "pinned": "sha256:d20a7b8b4184bf74fe77499b5460a3d69e582bc733d50287e40c3fe791764851",
+      "tag_ref": "public.ecr.aws/docker/library/node:22-slim"
+    },
+    {
+      "current": "sha256:ffa7e4953a77541cb9a9fc153ef4a55087b4d2c6af82fe8395b95beff5465f91",
+      "id": "node-22-alpine",
+      "moved": true,
+      "pinned": "sha256:6a0bf90f61533d4e81c50cde9fef48e29ee57f96ad8c8fe55b1d2dbeb234cb5f",
+      "tag_ref": "public.ecr.aws/docker/library/node:22-alpine"
+    },
+    {
+      "current": "sha256:2d5b39aa633d9bf2eab1c6fcff0d76f19f9780a26a51b2619f7c7c65abbacb3d",
+      "id": "node-24",
+      "moved": true,
+      "pinned": "sha256:cad9fdc84bf7bd827819f1f86f2b34290cf5e90abbedac56a157340c6f966d46",
+      "tag_ref": "public.ecr.aws/docker/library/node:24"
+    },
+    {
+      "current": "sha256:46fdd02b6cbcd624a4087ea298e4c8505e5d400c4ee5181e4dd06e2297d647ae",
+      "id": "golang-1.24",
+      "moved": false,
+      "pinned": "sha256:46fdd02b6cbcd624a4087ea298e4c8505e5d400c4ee5181e4dd06e2297d647ae",
+      "tag_ref": "public.ecr.aws/docker/library/golang:1.24"
+    },
+    {
+      "current": "sha256:78c9e40f10516d7070156948a1747347cc5093022f06deeff3c9decd5faa3af7",
+      "id": "golang-1.25-alpine",
+      "moved": false,
+      "pinned": "sha256:78c9e40f10516d7070156948a1747347cc5093022f06deeff3c9decd5faa3af7",
+      "tag_ref": "public.ecr.aws/docker/library/golang:1.25-alpine"
+    },
+    {
+      "current": "sha256:aefbdc418c9bc16e06e91394d74dfd3bb2084a59b9e6c0f4e2a87beff5d5cc0e",
+      "id": "temurin-21-jre",
+      "moved": false,
+      "pinned": "sha256:aefbdc418c9bc16e06e91394d74dfd3bb2084a59b9e6c0f4e2a87beff5d5cc0e",
+      "tag_ref": "public.ecr.aws/docker/library/eclipse-temurin:21-jre"
+    },
+    {
+      "current": "sha256:ef67070e3ad513fcf1573f5df0ae7c9732cf9f6e75e818f6d2a63a5009ab034d",
+      "id": "temurin-17-jdk",
+      "moved": false,
+      "pinned": "sha256:ef67070e3ad513fcf1573f5df0ae7c9732cf9f6e75e818f6d2a63a5009ab034d",
+      "tag_ref": "public.ecr.aws/docker/library/eclipse-temurin:17-jdk"
+    },
+    {
+      "current": "sha256:11278cafbf751f443b516c977f5bc6c88da86e32b386a57323a9cf3137f56b0b",
+      "id": "ruby-3.4-slim",
+      "moved": false,
+      "pinned": "sha256:11278cafbf751f443b516c977f5bc6c88da86e32b386a57323a9cf3137f56b0b",
+      "tag_ref": "public.ecr.aws/docker/library/ruby:3.4-slim"
+    },
+    {
+      "current": "sha256:9c4fd0c34ef099c32649b40f3e0cf75b2e427cb678dc7f60ebb6d1d66a95ef9a",
+      "id": "php-8.3-fpm",
+      "moved": false,
+      "pinned": "sha256:9c4fd0c34ef099c32649b40f3e0cf75b2e427cb678dc7f60ebb6d1d66a95ef9a",
+      "tag_ref": "public.ecr.aws/docker/library/php:8.3-fpm"
+    },
+    {
+      "current": "sha256:a49818480993ee826118f0f55e65c2fbcd5185a21ccf7b3b4e7c148eaee2a526",
+      "id": "php-8.4-apache",
+      "moved": false,
+      "pinned": "sha256:a49818480993ee826118f0f55e65c2fbcd5185a21ccf7b3b4e7c148eaee2a526",
+      "tag_ref": "public.ecr.aws/docker/library/php:8.4-apache"
+    },
+    {
+      "current": "sha256:76f86a22778e1f4a733f11cbcd8f71f869cfd874f0fd0a40f2810798fe51a0e8",
+      "id": "perl-5.40",
+      "moved": false,
+      "pinned": "sha256:76f86a22778e1f4a733f11cbcd8f71f869cfd874f0fd0a40f2810798fe51a0e8",
+      "tag_ref": "public.ecr.aws/docker/library/perl:5.40"
+    },
+    {
+      "current": "sha256:6a8589f7477584a6dc4e8a573a3469fd8ce973e6c8124089da5bf37820d1c780",
+      "id": "rust-1-slim",
+      "moved": false,
+      "pinned": "sha256:6a8589f7477584a6dc4e8a573a3469fd8ce973e6c8124089da5bf37820d1c780",
+      "tag_ref": "public.ecr.aws/docker/library/rust:1-slim"
+    },
+    {
+      "current": "sha256:0ee3ad542a77edbf8bd220a6ad7a080134eac7b2bb123c4d4b19e06e50a1fc94",
+      "id": "nginx-1.28",
+      "moved": false,
+      "pinned": "sha256:0ee3ad542a77edbf8bd220a6ad7a080134eac7b2bb123c4d4b19e06e50a1fc94",
+      "tag_ref": "public.ecr.aws/docker/library/nginx:1.28"
+    },
+    {
+      "current": "sha256:fce2b71d84902b403d4049ba71a7d04131a6f22e9d3229bca6bbd9e9bb367b3e",
+      "id": "nginx-mainline-alpine",
+      "moved": true,
+      "pinned": "sha256:54845972134f849c623fe5cfbedee7e1d35a5708c84a4f36bf9471a9b7aa673d",
+      "tag_ref": "public.ecr.aws/docker/library/nginx:mainline-alpine"
+    },
+    {
+      "current": "sha256:2b01acd4a9fd067b35b1afee5f92ab814d17ef0bd772ce617f9dee79adb93b0b",
+      "id": "httpd-2.4",
+      "moved": true,
+      "pinned": "sha256:98fa7a33501c7d2e51be022bacb570b45fbe6c808d4caeaf9cfb6197cc105d4f",
+      "tag_ref": "public.ecr.aws/docker/library/httpd:2.4"
+    },
+    {
+      "current": "sha256:a51259964f4a21dd5ad889d25c0d235359150858c425f86112585eea2db29cc1",
+      "id": "tomcat-10.1-jdk21",
+      "moved": true,
+      "pinned": "sha256:0a56fa9d376214e8e2af39bcce08c1187aae703a7455579e39fd5374dd33d729",
+      "tag_ref": "public.ecr.aws/docker/library/tomcat:10.1-jdk21"
+    },
+    {
+      "current": "sha256:4c66dca3c1a2ef28c0f5967e7a12302740a331785af5d39450e02d024b234177",
+      "id": "redis-8",
+      "moved": true,
+      "pinned": "sha256:fb203e9d513a16f6ac069fe15b907afefd760ce513aaf7371171d148be0ebc82",
+      "tag_ref": "public.ecr.aws/docker/library/redis:8"
+    },
+    {
+      "current": "sha256:db5f4f7bb77caf012de2902f3b4667ff020a9e6b67e4216a027b58f72ba90eb4",
+      "id": "redis-7.4",
+      "moved": false,
+      "pinned": "sha256:db5f4f7bb77caf012de2902f3b4667ff020a9e6b67e4216a027b58f72ba90eb4",
+      "tag_ref": "public.ecr.aws/docker/library/redis:7.4"
+    },
+    {
+      "current": "sha256:e711be2c7ff64c9eb8883fc87571621be6caa2f943d825a49e5d20ac5b0221d7",
+      "id": "postgres-17",
+      "moved": false,
+      "pinned": "sha256:e711be2c7ff64c9eb8883fc87571621be6caa2f943d825a49e5d20ac5b0221d7",
+      "tag_ref": "public.ecr.aws/docker/library/postgres:17"
+    },
+    {
+      "current": "sha256:5d522d0586817f1c679d9ae2c1952fc2989fefe65d48738982b48501c558f6ee",
+      "id": "postgres-16-alpine",
+      "moved": true,
+      "pinned": "sha256:9d9e487c1bd6413c52ccb3c02f46c8e37fa1e1d1a32a84519eb4e68d0ad1da30",
+      "tag_ref": "public.ecr.aws/docker/library/postgres:16-alpine"
+    },
+    {
+      "current": "sha256:d749cff259216c79bc22f77d1f1cbbe8a4673cfa22d9ad810fa4119b03e183e1",
+      "id": "mysql-8.4",
+      "moved": true,
+      "pinned": "sha256:8ab06871f85315a16804c7d32308089e969b40760267cac32ba7f7c5e62de090",
+      "tag_ref": "public.ecr.aws/docker/library/mysql:8.4"
+    },
+    {
+      "current": "sha256:27531ed8ecf140e69be6bbdf4f73cae8567825e6397a86d5c0507b9e64bd2b72",
+      "id": "mariadb-11.4",
+      "moved": false,
+      "pinned": "sha256:27531ed8ecf140e69be6bbdf4f73cae8567825e6397a86d5c0507b9e64bd2b72",
+      "tag_ref": "public.ecr.aws/docker/library/mariadb:11.4"
+    },
+    {
+      "current": "sha256:72a51205e88be11dd16c77a37b9a491ee9b5a0432dccb1968d2e020b8a360412",
+      "id": "mongo-8.0",
+      "moved": true,
+      "pinned": "sha256:872223afd9b2ea8688ed47dad8abbc1eef89d8f2ef4c4a1bebfb448f09420ae2",
+      "tag_ref": "public.ecr.aws/docker/library/mongo:8.0"
+    },
+    {
+      "current": "sha256:85febc641981115f3fff59e2192b3a195d3b688ae227dd74dfe9ac2aa0194cfe",
+      "id": "rabbitmq-4-management",
+      "moved": true,
+      "pinned": "sha256:c1c3c9f0dd47032af9f1fc78f12c4d05a1dc0fb29a760754ee308c3d12132cfb",
+      "tag_ref": "public.ecr.aws/docker/library/rabbitmq:4-management"
+    },
+    {
+      "current": "sha256:9685b0b082a391511f5a23fce944c97f1441a4d2d361b4766f7f7f2e1cdfe657",
+      "id": "memcached-1.6",
+      "moved": false,
+      "pinned": "sha256:9685b0b082a391511f5a23fce944c97f1441a4d2d361b4766f7f7f2e1cdfe657",
+      "tag_ref": "public.ecr.aws/docker/library/memcached:1.6"
+    },
+    {
+      "current": "sha256:d08c5033d1604ad0e5aeaeab32b01d85b4add96b1789a8423440648cf37b31f6",
+      "id": "haproxy-3.0",
+      "moved": false,
+      "pinned": "sha256:d08c5033d1604ad0e5aeaeab32b01d85b4add96b1789a8423440648cf37b31f6",
+      "tag_ref": "public.ecr.aws/docker/library/haproxy:3.0"
+    },
+    {
+      "current": "sha256:46854f008e3e93eddbaaa5c8becee4e69cae62a019455f155a4c995e8263c429",
+      "id": "traefik-v3",
+      "moved": true,
+      "pinned": "sha256:2e288bd466b23d4c62a76c89ddddb2965798b7a3f925aaa4400982b5028e7f92",
+      "tag_ref": "public.ecr.aws/docker/library/traefik:v3"
+    },
+    {
+      "current": "sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424",
+      "id": "caddy-2",
+      "moved": false,
+      "pinned": "sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424",
+      "tag_ref": "public.ecr.aws/docker/library/caddy:2"
+    },
+    {
+      "current": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
+      "id": "registry-2",
+      "moved": false,
+      "pinned": "sha256:46faa9a1ae6813194b53921a370f2f4f8c5e1aae228a89bceafef5847a6a3278",
+      "tag_ref": "public.ecr.aws/docker/library/registry:2"
+    },
+    {
+      "current": "sha256:b7e75a20416ceefe24762ce6b007fb5fe22aaf10c4de72e5435a7f1a926c021f",
+      "id": "wordpress-php8.3",
+      "moved": true,
+      "pinned": "sha256:c0e9307f299de9b16f1054f7b7b85a5e7d11aacde727252d2a0eb41f7210a3c3",
+      "tag_ref": "public.ecr.aws/docker/library/wordpress:php8.3-apache"
+    },
+    {
+      "current": "sha256:80034909d9a9f0b89d3d2c583f07f3b7650309bc4e6b886ad5b860b9e1bfa439",
+      "id": "maven-3.9-temurin-21",
+      "moved": false,
+      "pinned": "sha256:80034909d9a9f0b89d3d2c583f07f3b7650309bc4e6b886ad5b860b9e1bfa439",
+      "tag_ref": "public.ecr.aws/docker/library/maven:3.9-eclipse-temurin-21"
+    },
+    {
+      "current": "sha256:6d635b323e6ab633016668144d38e368e2894bd824500369151573225078ee03",
+      "id": "distroless-static",
+      "moved": false,
+      "pinned": "sha256:6d635b323e6ab633016668144d38e368e2894bd824500369151573225078ee03",
+      "tag_ref": "gcr.io/distroless/static-debian12:latest"
+    },
+    {
+      "current": "sha256:d2add786f2a5f43d1ab3ae54cd3193de929d0d12c378ff60891921f56f3e47ff",
+      "id": "distroless-base",
+      "moved": false,
+      "pinned": "sha256:d2add786f2a5f43d1ab3ae54cd3193de929d0d12c378ff60891921f56f3e47ff",
+      "tag_ref": "gcr.io/distroless/base-debian12:latest"
+    },
+    {
+      "current": "sha256:87406cabca8cc6846b5ea08bd9b25960b4e29b845f76c1af0e3f4a0affd1d7b4",
+      "id": "distroless-python3",
+      "moved": false,
+      "pinned": "sha256:87406cabca8cc6846b5ea08bd9b25960b4e29b845f76c1af0e3f4a0affd1d7b4",
+      "tag_ref": "gcr.io/distroless/python3-debian12:latest"
+    },
+    {
+      "current": "sha256:5732983ef98fcde2b19a24d0d3b5f46644f059d339740e024f29a169eb8a2a65",
+      "id": "distroless-java21",
+      "moved": false,
+      "pinned": "sha256:5732983ef98fcde2b19a24d0d3b5f46644f059d339740e024f29a169eb8a2a65",
+      "tag_ref": "gcr.io/distroless/java21-debian12:latest"
+    },
+    {
+      "current": "sha256:8e8237445c76a400dfa7832936605e5da55752ec245b5dd659466506ed010fa7",
+      "id": "distroless-nodejs22",
+      "moved": false,
+      "pinned": "sha256:8e8237445c76a400dfa7832936605e5da55752ec245b5dd659466506ed010fa7",
+      "tag_ref": "gcr.io/distroless/nodejs22-debian12:latest"
+    },
+    {
+      "current": "sha256:61f512761cd07bf508307609981979bfa7888e3b767166a9f6f5e7f1e609b3e0",
+      "id": "chainguard-static",
+      "moved": true,
+      "pinned": "sha256:1aaa661860aedb82424919ed9b83fe651bad21555af018c56d09cda75d849091",
+      "tag_ref": "cgr.dev/chainguard/static:latest"
+    },
+    {
+      "current": "sha256:5bef088724067f8b4a8e2925688be5dac1af27fa2b013a38f1237abc26d7a908",
+      "id": "chainguard-python",
+      "moved": true,
+      "pinned": "sha256:e26000ea18ff4051734219d7de5a5d80624dca8f5e9d54374747eefcf64ffb55",
+      "tag_ref": "cgr.dev/chainguard/python:latest"
+    },
+    {
+      "current": "sha256:dab1f5eb73b9cc2fa43ff36c02012658e4caf5c631c78575ba5090001f76a874",
+      "id": "chainguard-node",
+      "moved": true,
+      "pinned": "sha256:63e354871c1f7694e115e162bef064e49a7b9105a6d029c9e9365d1b5cbc412b",
+      "tag_ref": "cgr.dev/chainguard/node:latest"
+    },
+    {
+      "current": "sha256:7c38f24774e3cbd906d2d33c38354ccf787635581c122965132c9bd309754d4a",
+      "id": "k8s-pause-3.10",
+      "moved": false,
+      "pinned": "sha256:7c38f24774e3cbd906d2d33c38354ccf787635581c122965132c9bd309754d4a",
+      "tag_ref": "registry.k8s.io/pause:3.10"
+    },
+    {
+      "current": "sha256:2324f485c8db937628a18c293d946327f3a7229b9f77213e8f2256f0b616a4ee",
+      "id": "k8s-coredns-1.12.0",
+      "moved": false,
+      "pinned": "sha256:2324f485c8db937628a18c293d946327f3a7229b9f77213e8f2256f0b616a4ee",
+      "tag_ref": "registry.k8s.io/coredns/coredns:v1.12.0"
+    },
+    {
+      "current": "sha256:d186bac2228c7c13e8e5f882c19239eaea083061282dc8e9586450fcea049bc9",
+      "id": "prometheus",
+      "moved": true,
+      "pinned": "sha256:89c1a644817e9ad70fa2af76c84898e327c1de7063735f962e8313b1e28672c3",
+      "tag_ref": "quay.io/prometheus/prometheus:latest"
+    },
+    {
+      "current": "sha256:f99f6e8dcad00fb95ff9fe81ceb1e6442fd9b4180f177da02e8437c845d570eb",
+      "id": "node-exporter",
+      "moved": false,
+      "pinned": "sha256:f99f6e8dcad00fb95ff9fe81ceb1e6442fd9b4180f177da02e8437c845d570eb",
+      "tag_ref": "quay.io/prometheus/node-exporter:latest"
+    },
+    {
+      "current": "sha256:f34fd5466d42d8f21b41f9f752622838c1de794c95de167eb371ba22d3fadb5a",
+      "id": "dotnet-aspnet-8.0",
+      "moved": false,
+      "pinned": "sha256:f34fd5466d42d8f21b41f9f752622838c1de794c95de167eb371ba22d3fadb5a",
+      "tag_ref": "mcr.microsoft.com/dotnet/aspnet:8.0"
+    },
+    {
+      "current": "sha256:e06da7bd10651e3f4b7b8f07e7c97e3bb40ecac8931d75ed5f1cf40e4a942ed7",
+      "id": "dotnet-runtime-9.0",
+      "moved": false,
+      "pinned": "sha256:e06da7bd10651e3f4b7b8f07e7c97e3bb40ecac8931d75ed5f1cf40e4a942ed7",
+      "tag_ref": "mcr.microsoft.com/dotnet/runtime:9.0"
+    }
+  ]
+}
