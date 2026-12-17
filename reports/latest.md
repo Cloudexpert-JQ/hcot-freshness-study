@@ -1,25 +1,25 @@
-# Daily report — 2026-12-16
+# Daily report — 2026-12-17
 
-Study day 11.6 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 12.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 4 of 6 expected — **MISSING RUNS**
-  - 2026-12-15T22:18:33Z: 72797 findings, 0 scan errors; trivy DB 2026-12-15T19:06, grype DB 2026-12-15T06:25
-  - 2026-12-16T02:42:09Z: 72824 findings, 0 scan errors; trivy DB 2026-12-16T01:11, grype DB 2026-12-15T06:25
-  - 2026-12-16T08:04:11Z: 73563 findings, 0 scan errors; trivy DB 2026-12-16T01:11, grype DB 2026-12-16T06:19
   - 2026-12-16T18:56:50Z: 73595 findings, 0 scan errors; trivy DB 2026-12-16T13:30, grype DB 2026-12-16T06:19
+  - 2026-12-17T00:57:05Z: 75544 findings, 0 scan errors; trivy DB 2026-12-16T19:08, grype DB 2026-12-16T06:19
+  - 2026-12-17T07:18:29Z: 75570 findings, 0 scan errors; trivy DB 2026-12-17T01:08, grype DB 2026-12-16T06:19
+  - 2026-12-17T15:04:49Z: 76076 findings, 0 scan errors; trivy DB 2026-12-17T13:12, grype DB 2026-12-17T06:19
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 47078 / 25667 | 47189 / 26406 |
-| critical/high with fix | 1927 / 1580 | 3630 / 2358 | 3790 / 2497 |
-| in language packages | 776 / 1176 | 903 / 1313 | 905 / 1315 |
+| all findings | 42060 / 24667 | 47157 / 26406 | 49206 / 26870 |
+| critical/high with fix | 1927 / 1580 | 3630 / 2497 | 4104 / 2559 |
+| in language packages | 776 / 1176 | 905 / 1315 | 905 / 1373 |
 
-- New since day 0: 5229 / 2772 (critical/high with fix: 760 / 351)
-- New in last 24 h: 111 / 739; no longer reported: 0 / 0
+- New since day 0: 7246 / 3239 (critical/high with fix: 1020 / 409)
+- New in last 24 h: 2049 / 467; no longer reported: 0 / 3
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -30,21 +30,21 @@ Study day 11.6 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| amazonlinux-2023 | trivy | CVE-2026-15806 | python3 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-15806 | python3-libs 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-17084 | python3 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-17084 | python3-libs 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-18503 | python3 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-18503 | python3-libs 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-19672 | python3 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| amazonlinux-2023 | trivy | CVE-2026-19672 | python3-libs 3.9.25-1.amzn2023.0.11 | HIGH | 3.9.25-1.amzn2023.0.12 |
-| debian-12 | trivy | CVE-2026-150246 | login 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12 | trivy | CVE-2026-150246 | passwd 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12 | grype | CVE-2026-150246 | login 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12 | grype | CVE-2026-150246 | passwd 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12-slim | trivy | CVE-2026-150246 | login 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12-slim | trivy | CVE-2026-150246 | passwd 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
-| debian-12-slim | grype | CVE-2026-150246 | login 1:4.13+dfsg1-1+deb12u2 | HIGH | 1:4.13.1+dfsg1-0+deb12u1 |
+| golang-1.24 | trivy | CVE-2026-146213 | linux-libc-dev 6.12.63-1 | CRITICAL | 6.12.122-1 |
+| node-24 | trivy | CVE-2026-146213 | linux-libc-dev 6.1.192-3 | CRITICAL | 6.1.195-1 |
+| perl-5.40 | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| php-8.3-fpm | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| php-8.4-apache | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| python-3.12 | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| rust-1-slim | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| wordpress-php8.3 | trivy | CVE-2026-146213 | linux-libc-dev 6.12.118-1 | CRITICAL | 6.12.122-1 |
+| almalinux-9 | trivy | CVE-2026-128241 | expat 2.5.0-9.el9_9.4 | HIGH | 2.5.0-9.el9_9.11 |
+| almalinux-9 | grype | CVE-2026-136440 | python3-pip-wheel 21.3.1-2.el9_8 | HIGH | — |
+| almalinux-9 | grype | CVE-2026-137717 | krb5-libs 1.21.1-10.el9_8.1 | HIGH | — |
+| almalinux-9 | trivy | CVE-2026-137992 | expat 2.5.0-9.el9_9.4 | HIGH | 2.5.0-9.el9_9.11 |
+| almalinux-9 | grype | CVE-2026-150246 | shadow-utils 2:4.9-17.el9 | HIGH | — |
+| alpine-3.22 | grype | CVE-2026-38753 | busybox 1.37.0-r20 | HIGH | 1.37.0-r23 |
+| alpine-3.22 | grype | CVE-2026-38753 | busybox-binsh 1.37.0-r20 | HIGH | 1.37.0-r23 |
 
 ## Upstream tags
 
