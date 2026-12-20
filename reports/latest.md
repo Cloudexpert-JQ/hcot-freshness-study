@@ -1,25 +1,26 @@
-# Daily report — 2026-12-19
+# Daily report — 2026-12-20
 
-Study day 14.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 15.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
-- Rescans: 4 of 6 expected — **MISSING RUNS**
-  - 2026-12-18T18:07:44Z: 76391 findings, 0 scan errors; trivy DB 2026-12-18T13:11, grype DB 2026-12-18T06:20
-  - 2026-12-18T21:58:54Z: 76520 findings, 0 scan errors; trivy DB 2026-12-18T19:11, grype DB 2026-12-18T06:20
-  - 2026-12-19T06:26:22Z: 76520 findings, 0 scan errors; trivy DB 2026-12-18T19:11, grype DB 2026-12-18T06:20
-  - 2026-12-19T13:14:38Z: 76827 findings, 0 scan errors; trivy DB 2026-12-19T07:05, grype DB 2026-12-19T06:18
+- Rescans: 5 of 6 expected — OK
+  - 2026-12-19T17:40:10Z: 76827 findings, 0 scan errors; trivy DB 2026-12-19T13:11, grype DB 2026-12-19T06:18
+  - 2026-12-19T22:42:15Z: 76817 findings, 0 scan errors; trivy DB 2026-12-19T19:08, grype DB 2026-12-19T06:18
+  - 2026-12-20T02:42:04Z: 76814 findings, 0 scan errors; trivy DB 2026-12-20T01:19, grype DB 2026-12-19T06:18
+  - 2026-12-20T06:42:14Z: 76814 findings, 0 scan errors; trivy DB 2026-12-20T01:19, grype DB 2026-12-19T06:18
+  - 2026-12-20T12:42:32Z: 76812 findings, 0 scan errors; trivy DB 2026-12-20T07:12, grype DB 2026-12-20T06:18
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 49370 / 26917 | 49746 / 27081 |
-| critical/high with fix | 1927 / 1580 | 4223 / 2623 | 4251 / 2660 |
-| in language packages | 776 / 1176 | 905 / 1373 | 905 / 1403 |
+| all findings | 42060 / 24667 | 49746 / 27081 | 49733 / 27079 |
+| critical/high with fix | 1927 / 1580 | 4251 / 2660 | 4263 / 2692 |
+| in language packages | 776 / 1176 | 905 / 1403 | 905 / 1403 |
 
-- New since day 0: 7805 / 3479 (critical/high with fix: 1171 / 507)
-- New in last 24 h: 376 / 186; no longer reported: 0 / 22
+- New since day 0: 7796 / 3481 (critical/high with fix: 1172 / 507)
+- New in last 24 h: 1 / 2; no longer reported: 14 / 4
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -30,21 +31,9 @@ Study day 14.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| chainguard-node | grype | CVE-2026-143945 | nodejs-26 26.14.0-r0 | CRITICAL | 26.15.1-r0 |
-| httpd-2.4 | grype | CVE-2026-130807 | httpd 2.4.71 | CRITICAL | 2.4.72 |
-| httpd-2.4 | grype | CVE-2026-137827 | httpd 2.4.71 | CRITICAL | 2.4.72 |
-| rabbitmq-4-management | grype | CVE-2026-128875 | erlang 29.1.3 | CRITICAL | 15.0,15.2.7.16,16.4.0.9,17.1.3,27.0,27.3.4.21,28.5.0.10,29.2 |
-| almalinux-9 | grype | CVE-2026-154739 | sqlite-libs 3.34.1-11.el9_8 | HIGH | — |
-| almalinux-9 | grype | CVE-2026-154740 | sqlite-libs 3.34.1-11.el9_8 | HIGH | — |
-| chainguard-node | trivy | CVE-2026-136270 | glibc-2.44 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | trivy | CVE-2026-136270 | glibc-2.44-locale-posix 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | trivy | CVE-2026-136270 | ld-linux-2.44 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | trivy | CVE-2026-136270 | libcrypt1-2.44 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | grype | CVE-2026-136270 | glibc-2.44-locale-posix 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | grype | CVE-2026-136270 | ld-linux-2.44 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | grype | CVE-2026-136270 | libcrypt1-2.44 2.44-r32 | HIGH | 2.44-r34 |
-| chainguard-node | trivy | CVE-2026-143945 | nodejs-26 26.14.0-r0 | HIGH | 26.15.1-r0 |
-| chainguard-node | grype | CVE-2026-146838 | glibc-2.44-locale-posix 2.44-r32 | HIGH | 2.44-r34 |
+| amazonlinux-2023 | grype | ALAS2023-2026-3657 | expat 2.8.3-1.amzn2023.0.1 | MEDIUM | 2.11.0-1.amzn2023.0.2 |
+| postgres-16-alpine | trivy | CVE-2026-155441 | krb5-libs 1.22.3-r0 | UNKNOWN | 1.22.5-r0 |
+| postgres-16-alpine | grype | CVE-2026-155441 | krb5-libs 1.22.3-r0 | UNKNOWN | 1.22.5-r0 |
 
 ## Upstream tags
 
