@@ -1,26 +1,26 @@
-# Daily report — 2026-12-20
+# Daily report — 2026-12-21
 
-Study day 15.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 16.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 5 of 6 expected — OK
-  - 2026-12-19T17:40:10Z: 76827 findings, 0 scan errors; trivy DB 2026-12-19T13:11, grype DB 2026-12-19T06:18
-  - 2026-12-19T22:42:15Z: 76817 findings, 0 scan errors; trivy DB 2026-12-19T19:08, grype DB 2026-12-19T06:18
-  - 2026-12-20T02:42:04Z: 76814 findings, 0 scan errors; trivy DB 2026-12-20T01:19, grype DB 2026-12-19T06:18
-  - 2026-12-20T06:42:14Z: 76814 findings, 0 scan errors; trivy DB 2026-12-20T01:19, grype DB 2026-12-19T06:18
-  - 2026-12-20T12:42:32Z: 76812 findings, 0 scan errors; trivy DB 2026-12-20T07:12, grype DB 2026-12-20T06:18
+  - 2026-12-20T16:42:03Z: 76812 findings, 0 scan errors; trivy DB 2026-12-20T13:09, grype DB 2026-12-20T06:18
+  - 2026-12-20T22:23:23Z: 76826 findings, 0 scan errors; trivy DB 2026-12-20T19:07, grype DB 2026-12-20T06:18
+  - 2026-12-21T02:03:22Z: 77024 findings, 0 scan errors; trivy DB 2026-12-21T01:14, grype DB 2026-12-20T06:18
+  - 2026-12-21T06:42:14Z: 77024 findings, 0 scan errors; trivy DB 2026-12-21T01:14, grype DB 2026-12-20T06:18
+  - 2026-12-21T12:42:12Z: 77222 findings, 0 scan errors; trivy DB 2026-12-21T11:02, grype DB 2026-12-21T06:26
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 49746 / 27081 | 49733 / 27079 |
-| critical/high with fix | 1927 / 1580 | 4251 / 2660 | 4263 / 2692 |
+| all findings | 42060 / 24667 | 49733 / 27079 | 49945 / 27277 |
+| critical/high with fix | 1927 / 1580 | 4263 / 2692 | 4248 / 2693 |
 | in language packages | 776 / 1176 | 905 / 1403 | 905 / 1403 |
 
-- New since day 0: 7796 / 3481 (critical/high with fix: 1172 / 507)
-- New in last 24 h: 1 / 2; no longer reported: 14 / 4
+- New since day 0: 8008 / 3679 (critical/high with fix: 1148 / 508)
+- New in last 24 h: 212 / 198; no longer reported: 0 / 0
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -31,9 +31,21 @@ Study day 15.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| amazonlinux-2023 | grype | ALAS2023-2026-3657 | expat 2.8.3-1.amzn2023.0.1 | MEDIUM | 2.11.0-1.amzn2023.0.2 |
-| postgres-16-alpine | trivy | CVE-2026-155441 | krb5-libs 1.22.3-r0 | UNKNOWN | 1.22.5-r0 |
-| postgres-16-alpine | grype | CVE-2026-155441 | krb5-libs 1.22.3-r0 | UNKNOWN | 1.22.5-r0 |
+| debian-13 | trivy | CVE-2026-156327 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156327 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156328 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156328 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156329 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156329 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156330 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156330 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156331 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156331 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156332 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156332 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156333 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | grype | CVE-2026-156333 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| debian-13 | trivy | CVE-2026-156334 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
 
 ## Upstream tags
 
