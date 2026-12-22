@@ -1,26 +1,27 @@
-# Daily report — 2026-12-21
+# Daily report — 2026-12-22
 
-Study day 16.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 17.3 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
-- Rescans: 5 of 6 expected — OK
-  - 2026-12-20T16:42:03Z: 76812 findings, 0 scan errors; trivy DB 2026-12-20T13:09, grype DB 2026-12-20T06:18
-  - 2026-12-20T22:23:23Z: 76826 findings, 0 scan errors; trivy DB 2026-12-20T19:07, grype DB 2026-12-20T06:18
-  - 2026-12-21T02:03:22Z: 77024 findings, 0 scan errors; trivy DB 2026-12-21T01:14, grype DB 2026-12-20T06:18
-  - 2026-12-21T06:42:14Z: 77024 findings, 0 scan errors; trivy DB 2026-12-21T01:14, grype DB 2026-12-20T06:18
+- Rescans: 6 of 6 expected — OK
   - 2026-12-21T12:42:12Z: 77222 findings, 0 scan errors; trivy DB 2026-12-21T11:02, grype DB 2026-12-21T06:26
+  - 2026-12-21T16:42:05Z: 78365 findings, 0 scan errors; trivy DB 2026-12-21T13:07, grype DB 2026-12-21T06:26
+  - 2026-12-21T20:41:59Z: 78383 findings, 0 scan errors; trivy DB 2026-12-21T19:15, grype DB 2026-12-21T06:26
+  - 2026-12-22T00:42:03Z: 78383 findings, 0 scan errors; trivy DB 2026-12-21T19:15, grype DB 2026-12-21T06:26
+  - 2026-12-22T04:42:19Z: 78388 findings, 0 scan errors; trivy DB 2026-12-22T01:12, grype DB 2026-12-21T06:26
+  - 2026-12-22T08:42:02Z: 78435 findings, 0 scan errors; trivy DB 2026-12-22T07:12, grype DB 2026-12-22T06:20
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 49733 / 27079 | 49945 / 27277 |
-| critical/high with fix | 1927 / 1580 | 4263 / 2692 | 4248 / 2693 |
-| in language packages | 776 / 1176 | 905 / 1403 | 905 / 1403 |
+| all findings | 42060 / 24667 | 49945 / 27079 | 51118 / 27317 |
+| critical/high with fix | 1927 / 1580 | 4289 / 2692 | 4258 / 2711 |
+| in language packages | 776 / 1176 | 905 / 1403 | 907 / 1417 |
 
-- New since day 0: 8008 / 3679 (critical/high with fix: 1148 / 508)
-- New in last 24 h: 212 / 198; no longer reported: 0 / 0
+- New since day 0: 9184 / 3722 (critical/high with fix: 1158 / 526)
+- New in last 24 h: 1179 / 273; no longer reported: 6 / 35
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -31,21 +32,21 @@ Study day 16.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| debian-13 | trivy | CVE-2026-156327 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156327 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156328 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156328 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156329 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156329 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156330 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156330 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156331 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156331 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156332 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156332 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156333 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | grype | CVE-2026-156333 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
-| debian-13 | trivy | CVE-2026-156334 | libsqlite3-0 3.46.1-7+deb13u2 | UNKNOWN | — |
+| node-24 | grype | CVE-2026-8926 | curl 7.88.1-10+deb12u15 | CRITICAL | — |
+| node-24 | grype | CVE-2026-8926 | libcurl3-gnutls 7.88.1-10+deb12u15 | CRITICAL | — |
+| node-24 | grype | CVE-2026-8926 | libcurl4 7.88.1-10+deb12u15 | CRITICAL | — |
+| node-24 | grype | CVE-2026-8926 | libcurl4-openssl-dev 7.88.1-10+deb12u15 | CRITICAL | — |
+| tomcat-10.1-jdk21 | grype | CVE-2026-135281 | tomcat-coyote 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
+| tomcat-10.1-jdk21 | grype | CVE-2026-135329 | tomcat-coyote 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
+| tomcat-10.1-jdk21 | grype | CVE-2026-136767 | tomcat-coyote 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
+| tomcat-10.1-jdk21 | grype | CVE-2026-136989 | tomcat-coyote 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
+| tomcat-10.1-jdk21 | grype | CVE-2026-94232 | tomcat-coyote 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
+| almalinux-9 | grype | CVE-2026-144713 | krb5-libs 1.21.1-10.el9_8.1 | HIGH | — |
+| almalinux-9 | grype | CVE-2026-146838 | glibc 2.34-290.el9_9 | HIGH | 0:2.34-290.el9_9.3 |
+| almalinux-9 | grype | CVE-2026-146838 | glibc-common 2.34-290.el9_9 | HIGH | 0:2.34-290.el9_9.3 |
+| almalinux-9 | grype | CVE-2026-146838 | glibc-minimal-langpack 2.34-290.el9_9 | HIGH | 0:2.34-290.el9_9.3 |
+| chainguard-node | grype | GHSA-fc4x-77cm-c82f | promzard 4.0.0 | HIGH | — |
+| memcached-1.6 | grype | CVE-2026-151645 | memcached 1.6.46 | HIGH | 1.6.47 |
 
 ## Upstream tags
 
