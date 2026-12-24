@@ -1,26 +1,26 @@
-# Daily report — 2026-12-23
+# Daily report — 2026-12-24
 
-Study day 18.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 19.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 5 of 6 expected — OK
-  - 2026-12-22T16:42:37Z: 78443 findings, 0 scan errors; trivy DB 2026-12-22T13:16, grype DB 2026-12-22T06:20
-  - 2026-12-22T21:57:34Z: 81847 findings, 0 scan errors; trivy DB 2026-12-22T19:13, grype DB 2026-12-22T06:20
-  - 2026-12-23T02:20:03Z: 81847 findings, 0 scan errors; trivy DB 2026-12-22T19:13, grype DB 2026-12-22T06:20
-  - 2026-12-23T08:42:07Z: 82190 findings, 0 scan errors; trivy DB 2026-12-23T07:13, grype DB 2026-12-23T06:20
-  - 2026-12-23T12:42:14Z: 82190 findings, 0 scan errors; trivy DB 2026-12-23T07:13, grype DB 2026-12-23T06:20
+  - 2026-12-23T16:42:02Z: 82195 findings, 0 scan errors; trivy DB 2026-12-23T13:12, grype DB 2026-12-23T06:20
+  - 2026-12-23T21:58:48Z: 82195 findings, 0 scan errors; trivy DB 2026-12-23T19:14, grype DB 2026-12-23T06:20
+  - 2026-12-24T02:37:44Z: 82195 findings, 0 scan errors; trivy DB 2026-12-23T19:14, grype DB 2026-12-23T06:20
+  - 2026-12-24T06:42:29Z: 82200 findings, 0 scan errors; trivy DB 2026-12-24T01:36, grype DB 2026-12-23T06:20
+  - 2026-12-24T10:22:11Z: 82357 findings, 0 scan errors; trivy DB 2026-12-24T07:22, grype DB 2026-12-24T06:22
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 51118 / 27317 | 54691 / 27499 |
-| critical/high with fix | 1927 / 1580 | 4258 / 2711 | 4289 / 2730 |
-| in language packages | 776 / 1176 | 907 / 1417 | 910 / 1422 |
+| all findings | 42060 / 24667 | 54691 / 27499 | 54727 / 27630 |
+| critical/high with fix | 1927 / 1580 | 4289 / 2730 | 4296 / 2778 |
+| in language packages | 776 / 1176 | 910 / 1422 | 914 / 1512 |
 
-- New since day 0: 12757 / 3906 (critical/high with fix: 1188 / 545)
-- New in last 24 h: 3573 / 184; no longer reported: 0 / 2
+- New since day 0: 12822 / 4066 (critical/high with fix: 1197 / 593)
+- New in last 24 h: 92 / 189; no longer reported: 56 / 58
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -31,21 +31,21 @@ Study day 18.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| tomcat-10.1-jdk21 | grype | CVE-2026-136824 | tomcat-websocket 10.1.62 | CRITICAL | 9.0.125,10.1.63,11.0.30 |
-| almalinux-9 | trivy | CVE-2026-146838 | glibc 2.34-290.el9_9 | HIGH | 2.34-290.el9_9.3 |
-| almalinux-9 | trivy | CVE-2026-146838 | glibc-common 2.34-290.el9_9 | HIGH | 2.34-290.el9_9.3 |
-| almalinux-9 | trivy | CVE-2026-146838 | glibc-minimal-langpack 2.34-290.el9_9 | HIGH | 2.34-290.el9_9.3 |
-| almalinux-9 | trivy | CVE-2026-150246 | shadow-utils 2:4.9-17.el9 | HIGH | 2:4.9-17.el9_9.1 |
-| almalinux-9 | trivy | CVE-2026-154739 | sqlite-libs 3.34.1-11.el9_8 | HIGH | 3.34.1-13.el9_9 |
-| almalinux-9 | trivy | CVE-2026-154740 | sqlite-libs 3.34.1-11.el9_8 | HIGH | 3.34.1-13.el9_9 |
-| almalinux-9 | trivy | CVE-2026-154741 | sqlite-libs 3.34.1-11.el9_8 | HIGH | 3.34.1-13.el9_9 |
-| almalinux-9 | trivy | CVE-2026-154742 | sqlite-libs 3.34.1-11.el9_8 | HIGH | 3.34.1-13.el9_9 |
-| chainguard-node | grype | CVE-2026-146837 | glibc-2.44-locale-posix 2.44-r32 | HIGH | 2.44-r38 |
-| chainguard-node | grype | CVE-2026-146837 | ld-linux-2.44 2.44-r32 | HIGH | 2.44-r38 |
-| chainguard-node | grype | CVE-2026-146837 | libcrypt1-2.44 2.44-r32 | HIGH | 2.44-r38 |
-| chainguard-python | grype | CVE-2026-146837 | glibc-2.44-locale-posix 2.44-r32 | HIGH | 2.44-r38 |
-| chainguard-python | grype | CVE-2026-146837 | ld-linux-2.44 2.44-r32 | HIGH | 2.44-r38 |
-| debian-13 | grype | CVE-2026-120664 | libssl3t64 3.5.9-1~deb13u1 | HIGH | — |
+| php-8.3-fpm | grype | CVE-2026-128988 | php-cli 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-128988 | php-fpm 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-150630 | php-cli 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-150630 | php-fpm 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-150691 | php-cli 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-150691 | php-fpm 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-151070 | php-cli 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-151070 | php-fpm 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-151113 | php-cli 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.3-fpm | grype | CVE-2026-151113 | php-fpm 8.3.37 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.4-apache | grype | CVE-2026-128988 | libphp 8.4.28 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.4-apache | grype | CVE-2026-128988 | php-cli 8.4.28 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.4-apache | grype | CVE-2026-150630 | libphp 8.4.28 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.4-apache | grype | CVE-2026-150630 | php-cli 8.4.28 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
+| php-8.4-apache | grype | CVE-2026-150691 | libphp 8.4.28 | CRITICAL | 8.2.37,8.3.38,8.4.29,8.5.14,8.6.1 |
 
 ## Upstream tags
 
