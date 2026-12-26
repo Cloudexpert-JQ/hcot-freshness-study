@@ -1,26 +1,26 @@
-# Daily report — 2026-12-25
+# Daily report — 2026-12-26
 
-Study day 20.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 21.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 5 of 6 expected — OK
-  - 2026-12-24T20:42:00Z: 82368 findings, 0 scan errors; trivy DB 2026-12-24T19:11, grype DB 2026-12-24T06:22
-  - 2026-12-25T00:42:30Z: 82368 findings, 0 scan errors; trivy DB 2026-12-24T19:11, grype DB 2026-12-24T06:22
-  - 2026-12-25T04:42:18Z: 82435 findings, 0 scan errors; trivy DB 2026-12-25T01:16, grype DB 2026-12-24T06:22
-  - 2026-12-25T08:42:35Z: 82939 findings, 0 scan errors; trivy DB 2026-12-25T07:10, grype DB 2026-12-25T06:20
-  - 2026-12-25T12:42:06Z: 82939 findings, 0 scan errors; trivy DB 2026-12-25T07:10, grype DB 2026-12-25T06:20
+  - 2026-12-25T16:42:07Z: 82943 findings, 0 scan errors; trivy DB 2026-12-25T13:08, grype DB 2026-12-25T06:20
+  - 2026-12-25T20:41:59Z: 82943 findings, 0 scan errors; trivy DB 2026-12-25T19:14, grype DB 2026-12-25T06:20
+  - 2026-12-26T00:42:04Z: 82943 findings, 0 scan errors; trivy DB 2026-12-25T19:14, grype DB 2026-12-25T06:20
+  - 2026-12-26T06:45:17Z: 82956 findings, 0 scan errors; trivy DB 2026-12-26T01:21, grype DB 2026-12-25T06:20
+  - 2026-12-26T10:42:01Z: 83325 findings, 0 scan errors; trivy DB 2026-12-26T07:15, grype DB 2026-12-26T06:18
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 54726 / 27630 | 55161 / 27778 |
-| critical/high with fix | 1927 / 1580 | 4292 / 2778 | 4292 / 2779 |
+| all findings | 42060 / 24667 | 55161 / 27778 | 55178 / 28147 |
+| critical/high with fix | 1927 / 1580 | 4292 / 2779 | 4295 / 2779 |
 | in language packages | 776 / 1176 | 914 / 1512 | 914 / 1512 |
 
-- New since day 0: 13257 / 4214 (critical/high with fix: 1201 / 594)
-- New in last 24 h: 435 / 148; no longer reported: 0 / 0
+- New since day 0: 13274 / 4583 (critical/high with fix: 1196 / 594)
+- New in last 24 h: 17 / 369; no longer reported: 0 / 0
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -31,21 +31,21 @@ Study day 20.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| almalinux-9 | grype | CVE-2026-154491 | vim-minimal 2:8.2.2637-43.el9_9 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111483 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111484 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111878 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111950 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111951 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111952 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111953 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-111954 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-115528 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-115529 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-124332 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-124334 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-124335 | curl 8.23.0-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-125700 | curl 8.23.0-r0 | HIGH | — |
+| debian-13 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7+deb13u2 | HIGH | — |
+| distroless-python3 | grype | CVE-2026-159452 | libsqlite3-0 3.40.1-2+deb12u2 | HIGH | — |
+| dotnet-aspnet-8.0 | grype | CVE-2026-137326 | libicu72 72.1-3+deb12u1 | HIGH | — |
+| dotnet-runtime-9.0 | grype | CVE-2026-137326 | libicu72 72.1-3+deb12u1 | HIGH | — |
+| golang-1.24 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7 | HIGH | — |
+| haproxy-3.0 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7+deb13u2 | HIGH | — |
+| httpd-2.4 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7+deb13u2 | HIGH | — |
+| memcached-1.6 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7+deb13u2 | HIGH | — |
+| nginx-1.28 | grype | CVE-2026-159452 | libsqlite3-0 3.46.1-7+deb13u1 | HIGH | — |
+| node-24 | grype | CVE-2026-137326 | icu-devtools 72.1-3+deb12u1 | HIGH | — |
+| node-24 | grype | CVE-2026-137326 | libicu-dev 72.1-3+deb12u1 | HIGH | — |
+| node-24 | grype | CVE-2026-137326 | libicu72 72.1-3+deb12u1 | HIGH | — |
+| node-24 | grype | CVE-2026-159452 | libsqlite3-0 3.40.1-2+deb12u2 | HIGH | — |
+| node-24 | grype | CVE-2026-159452 | libsqlite3-dev 3.40.1-2+deb12u2 | HIGH | — |
+| perl-5.40 | grype | CVE-2026-137326 | icu-devtools 76.1-4 | HIGH | — |
 
 ## Upstream tags
 
