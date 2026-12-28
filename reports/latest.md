@@ -1,27 +1,27 @@
-# Daily report — 2026-12-27
+# Daily report — 2026-12-28
 
-Study day 22.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 23.3 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 6 of 6 expected — OK
-  - 2026-12-26T14:42:16Z: 83325 findings, 0 scan errors; trivy DB 2026-12-26T13:10, grype DB 2026-12-26T06:18
-  - 2026-12-26T20:42:18Z: 83325 findings, 0 scan errors; trivy DB 2026-12-26T19:10, grype DB 2026-12-26T06:18
-  - 2026-12-27T00:42:25Z: 83325 findings, 0 scan errors; trivy DB 2026-12-26T19:10, grype DB 2026-12-26T06:18
-  - 2026-12-27T04:42:09Z: 83325 findings, 0 scan errors; trivy DB 2026-12-27T01:17, grype DB 2026-12-26T06:18
-  - 2026-12-27T08:42:38Z: 83326 findings, 0 scan errors; trivy DB 2026-12-27T07:16, grype DB 2026-12-27T06:18
   - 2026-12-27T12:42:23Z: 83326 findings, 0 scan errors; trivy DB 2026-12-27T07:16, grype DB 2026-12-27T06:18
+  - 2026-12-27T16:42:16Z: 83393 findings, 0 scan errors; trivy DB 2026-12-27T13:24, grype DB 2026-12-27T06:18
+  - 2026-12-27T22:42:02Z: 83380 findings, 0 scan errors; trivy DB 2026-12-27T19:05, grype DB 2026-12-27T06:18
+  - 2026-12-28T02:42:07Z: 83355 findings, 0 scan errors; trivy DB 2026-12-28T01:20, grype DB 2026-12-27T06:18
+  - 2026-12-28T06:30:53Z: 83355 findings, 0 scan errors; trivy DB 2026-12-28T01:20, grype DB 2026-12-27T06:18
+  - 2026-12-28T10:42:07Z: 83317 findings, 0 scan errors; trivy DB 2026-12-28T07:15, grype DB 2026-12-28T06:27
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 55178 / 28147 | 55178 / 28148 |
-| critical/high with fix | 1927 / 1580 | 4295 / 2779 | 4295 / 2779 |
+| all findings | 42060 / 24667 | 55178 / 28148 | 55207 / 28110 |
+| critical/high with fix | 1927 / 1580 | 4295 / 2779 | 4292 / 2779 |
 | in language packages | 776 / 1176 | 914 / 1512 | 914 / 1512 |
 
-- New since day 0: 13274 / 4584 (critical/high with fix: 1196 / 594)
-- New in last 24 h: 0 / 1; no longer reported: 0 / 0
+- New since day 0: 13342 / 4585 (critical/high with fix: 1201 / 594)
+- New in last 24 h: 68 / 1; no longer reported: 39 / 39
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -32,7 +32,21 @@ Study day 22.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| almalinux-9 | grype | CVE-2026-155333 | vim-minimal 2:8.2.2637-43.el9_9 | HIGH | — |
+| node-24 | trivy | CVE-2025-39862 | linux-libc-dev 6.1.192-3 | HIGH | — |
+| node-24 | trivy | CVE-2026-72463 | linux-libc-dev 6.1.192-3 | HIGH | — |
+| node-24 | trivy | CVE-2026-74753 | linux-libc-dev 6.1.192-3 | HIGH | — |
+| golang-1.24 | trivy | CVE-2026-43188 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-52960 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-72345 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-80543 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-80544 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-80545 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| golang-1.24 | trivy | CVE-2026-80546 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
+| node-24 | trivy | CVE-2024-27080 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
+| node-24 | trivy | CVE-2024-53177 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
+| node-24 | trivy | CVE-2025-39775 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
+| node-24 | trivy | CVE-2025-39965 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
+| node-24 | trivy | CVE-2026-23355 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
 
 ## Upstream tags
 
