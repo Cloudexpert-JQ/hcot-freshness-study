@@ -115,3 +115,10 @@ scheduling delays.
   Reason for adding it: the 61-image series covers one month and cannot show why results
   change over longer periods. This entry was drafted with Claude (AI) at the author's
   direction.
+
+- **2026-12-29 (decided before the cutoff).** Primary analysis window: day 0
+  (2026-12-05 04:52 UTC) to **2027-01-05 23:59 UTC**. Collection keeps running
+  after the cutoff. Data after 2027-01-05 may be used only as a stated sensitivity
+  check (the same measures recomputed on the longer window, reported beside the
+  primary numbers), never to replace primary numbers. Reason: fix the window
+  before seeing the results, while the paper is drafted.
