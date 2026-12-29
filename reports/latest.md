@@ -1,27 +1,27 @@
-# Daily report — 2026-12-28
+# Daily report — 2026-12-29
 
-Study day 23.3 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 24.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
 - Rescans: 6 of 6 expected — OK
-  - 2026-12-27T12:42:23Z: 83326 findings, 0 scan errors; trivy DB 2026-12-27T07:16, grype DB 2026-12-27T06:18
-  - 2026-12-27T16:42:16Z: 83393 findings, 0 scan errors; trivy DB 2026-12-27T13:24, grype DB 2026-12-27T06:18
-  - 2026-12-27T22:42:02Z: 83380 findings, 0 scan errors; trivy DB 2026-12-27T19:05, grype DB 2026-12-27T06:18
-  - 2026-12-28T02:42:07Z: 83355 findings, 0 scan errors; trivy DB 2026-12-28T01:20, grype DB 2026-12-27T06:18
-  - 2026-12-28T06:30:53Z: 83355 findings, 0 scan errors; trivy DB 2026-12-28T01:20, grype DB 2026-12-27T06:18
-  - 2026-12-28T10:42:07Z: 83317 findings, 0 scan errors; trivy DB 2026-12-28T07:15, grype DB 2026-12-28T06:27
+  - 2026-12-28T14:42:26Z: 83317 findings, 0 scan errors; trivy DB 2026-12-28T13:15, grype DB 2026-12-28T06:27
+  - 2026-12-28T18:42:22Z: 83317 findings, 0 scan errors; trivy DB 2026-12-28T13:15, grype DB 2026-12-28T06:27
+  - 2026-12-28T22:42:21Z: 83413 findings, 0 scan errors; trivy DB 2026-12-28T19:13, grype DB 2026-12-28T06:27
+  - 2026-12-29T02:42:09Z: 83497 findings, 0 scan errors; trivy DB 2026-12-29T01:15, grype DB 2026-12-28T06:27
+  - 2026-12-29T06:42:15Z: 83497 findings, 0 scan errors; trivy DB 2026-12-29T01:15, grype DB 2026-12-28T06:27
+  - 2026-12-29T10:42:18Z: 83795 findings, 0 scan errors; trivy DB 2026-12-29T07:14, grype DB 2026-12-29T06:20
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 55178 / 28148 | 55207 / 28110 |
-| critical/high with fix | 1927 / 1580 | 4295 / 2779 | 4292 / 2779 |
-| in language packages | 776 / 1176 | 914 / 1512 | 914 / 1512 |
+| all findings | 42060 / 24667 | 55207 / 28110 | 55387 / 28408 |
+| critical/high with fix | 1927 / 1580 | 4292 / 2779 | 4397 / 2881 |
+| in language packages | 776 / 1176 | 914 / 1512 | 914 / 1515 |
 
-- New since day 0: 13342 / 4585 (critical/high with fix: 1201 / 594)
-- New in last 24 h: 68 / 1; no longer reported: 39 / 39
+- New since day 0: 13522 / 4884 (critical/high with fix: 1196 / 594)
+- New in last 24 h: 180 / 299; no longer reported: 0 / 1
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -32,21 +32,21 @@ Study day 23.3 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| node-24 | trivy | CVE-2025-39862 | linux-libc-dev 6.1.192-3 | HIGH | — |
-| node-24 | trivy | CVE-2026-72463 | linux-libc-dev 6.1.192-3 | HIGH | — |
-| node-24 | trivy | CVE-2026-74753 | linux-libc-dev 6.1.192-3 | HIGH | — |
-| golang-1.24 | trivy | CVE-2026-43188 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-52960 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-72345 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-80543 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-80544 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-80545 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| golang-1.24 | trivy | CVE-2026-80546 | linux-libc-dev 6.12.63-1 | MEDIUM | — |
-| node-24 | trivy | CVE-2024-27080 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
-| node-24 | trivy | CVE-2024-53177 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
-| node-24 | trivy | CVE-2025-39775 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
-| node-24 | trivy | CVE-2025-39965 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
-| node-24 | trivy | CVE-2026-23355 | linux-libc-dev 6.1.192-3 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-160591 | vim-minimal 2:8.2.2637-43.el9_9 | HIGH | — |
+| golang-1.24 | grype | CVE-2026-161184 | openssh-client 1:10.0p1-7 | HIGH | — |
+| node-24 | grype | CVE-2026-161184 | openssh-client 1:9.2p1-2+deb12u10 | HIGH | — |
+| perl-5.40 | grype | CVE-2026-161184 | openssh-client 1:10.0p1-7+deb13u4 | HIGH | — |
+| python-3.12 | grype | CVE-2026-161184 | openssh-client 1:10.0p1-7+deb13u4 | HIGH | — |
+| redis-8 | grype | CVE-2026-156562 | redis 8.12.1 | HIGH | — |
+| almalinux-9 | grype | CVE-2026-160589 | vim-minimal 2:8.2.2637-43.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-160590 | vim-minimal 2:8.2.2637-43.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-160592 | vim-minimal 2:8.2.2637-43.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-160593 | vim-minimal 2:8.2.2637-43.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-160641 | vim-minimal 2:8.2.2637-43.el9_9 | MEDIUM | — |
+| golang-1.24 | grype | CVE-2026-161179 | openssh-client 1:10.0p1-7 | MEDIUM | — |
+| golang-1.24 | grype | CVE-2026-161192 | openssh-client 1:10.0p1-7 | MEDIUM | — |
+| golang-1.24 | grype | CVE-2026-161193 | openssh-client 1:10.0p1-7 | MEDIUM | — |
+| golang-1.24 | grype | CVE-2026-161195 | openssh-client 1:10.0p1-7 | MEDIUM | — |
 
 ## Upstream tags
 
