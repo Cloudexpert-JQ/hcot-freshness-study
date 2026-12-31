@@ -1,26 +1,25 @@
-# Daily report — 2026-12-30
+# Daily report — 2026-12-31
 
-Study day 25.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 26.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
-- Rescans: 5 of 6 expected — OK
-  - 2026-12-29T16:42:28Z: 83967 findings, 0 scan errors; trivy DB 2026-12-29T13:11, grype DB 2026-12-29T06:20
-  - 2026-12-29T22:42:11Z: 85856 findings, 0 scan errors; trivy DB 2026-12-29T19:07, grype DB 2026-12-29T06:20
-  - 2026-12-30T02:42:22Z: 85949 findings, 0 scan errors; trivy DB 2026-12-30T01:16, grype DB 2026-12-29T06:20
-  - 2026-12-30T06:24:36Z: 85949 findings, 0 scan errors; trivy DB 2026-12-30T01:16, grype DB 2026-12-29T06:20
-  - 2026-12-30T10:42:22Z: 86606 findings, 0 scan errors; trivy DB 2026-12-30T07:18, grype DB 2026-12-30T06:20
+- Rescans: 4 of 6 expected — **MISSING RUNS**
+  - 2026-12-30T18:42:26Z: 86694 findings, 0 scan errors; trivy DB 2026-12-30T13:14, grype DB 2026-12-30T06:20
+  - 2026-12-31T00:42:24Z: 86696 findings, 0 scan errors; trivy DB 2026-12-30T19:15, grype DB 2026-12-30T06:20
+  - 2026-12-31T04:42:11Z: 86749 findings, 0 scan errors; trivy DB 2026-12-31T01:11, grype DB 2026-12-30T06:20
+  - 2026-12-31T10:42:29Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 55387 / 28408 | 57788 / 28818 |
-| critical/high with fix | 1927 / 1580 | 4397 / 2881 | 4405 / 2882 |
-| in language packages | 776 / 1176 | 914 / 1515 | 992 / 1617 |
+| all findings | 42060 / 24667 | 57876 / 28818 | 57937 / 29293 |
+| critical/high with fix | 1927 / 1580 | 4401 / 2882 | 4987 / 3090 |
+| in language packages | 776 / 1176 | 992 / 1617 | 1001 / 1634 |
 
-- New since day 0: 15923 / 5294 (critical/high with fix: 1204 / 595)
-- New in last 24 h: 2405 / 414; no longer reported: 4 / 4
+- New since day 0: 16072 / 5770 (critical/high with fix: 1582 / 601)
+- New in last 24 h: 61 / 476; no longer reported: 0 / 1
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -31,21 +30,21 @@ Study day 25.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| alpine-3.21 | grype | CVE-2026-157324 | busybox 1.37.0-r14 | HIGH | — |
-| alpine-3.21 | grype | CVE-2026-157324 | busybox-binsh 1.37.0-r14 | HIGH | — |
-| alpine-3.21 | grype | CVE-2026-157324 | ssl_client 1.37.0-r14 | HIGH | — |
-| alpine-3.22 | grype | CVE-2026-120664 | libcrypto3 3.5.9-r0 | HIGH | — |
-| alpine-3.22 | grype | CVE-2026-120664 | libssl3 3.5.9-r0 | HIGH | — |
-| alpine-3.22 | grype | CVE-2026-157324 | busybox 1.37.0-r20 | HIGH | — |
-| alpine-3.22 | grype | CVE-2026-157324 | busybox-binsh 1.37.0-r20 | HIGH | — |
-| alpine-3.22 | grype | CVE-2026-157324 | ssl_client 1.37.0-r20 | HIGH | — |
-| busybox-1.37 | grype | CVE-2026-157324 | busybox 1.37.0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-120664 | libcrypto3 3.5.9-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-120664 | libssl3 3.5.9-r0 | HIGH | — |
-| caddy-2 | grype | CVE-2026-157324 | busybox 1.37.0-r31 | HIGH | — |
-| caddy-2 | grype | CVE-2026-157324 | busybox-binsh 1.37.0-r31 | HIGH | — |
-| caddy-2 | grype | CVE-2026-157324 | ssl_client 1.37.0-r31 | HIGH | — |
-| chainguard-node | grype | CVE-2026-157324 | busybox 1.38.0-r4 | HIGH | — |
+| ruby-3.4-slim | trivy | CVE-2026-162279 | debug 1.11.0 | CRITICAL | 1.11.2 |
+| ruby-3.4-slim | trivy | CVE-2026-162280 | debug 1.11.0 | CRITICAL | 1.11.2 |
+| ruby-3.4-slim | grype | GHSA-7r39-x8rp-x2hf | debug 1.11.0 | CRITICAL | 1.11.2 |
+| ruby-3.4-slim | grype | GHSA-wg5r-4h8f-3w25 | debug 1.11.0 | CRITICAL | 1.11.2 |
+| almalinux-9 | grype | CVE-2026-159452 | sqlite-libs 3.34.1-11.el9_8 | HIGH | — |
+| debian-13 | grype | CVE-2026-72896 | libssl3t64 3.5.9-1~deb13u1 | HIGH | — |
+| debian-13 | grype | CVE-2026-72896 | openssl-provider-legacy 3.5.9-1~deb13u1 | HIGH | — |
+| distroless-base | grype | CVE-2026-72896 | libssl3 3.0.20-1~deb12u2 | HIGH | — |
+| distroless-nodejs22 | grype | CVE-2026-72896 | libssl3 3.0.18-1~deb12u2 | HIGH | — |
+| distroless-python3 | grype | CVE-2026-72896 | libssl3 3.0.19-1~deb12u2 | HIGH | — |
+| dotnet-aspnet-8.0 | grype | CVE-2026-72896 | libssl3 3.0.22-1~deb12u2 | HIGH | — |
+| dotnet-aspnet-8.0 | grype | CVE-2026-72896 | openssl 3.0.22-1~deb12u2 | HIGH | — |
+| dotnet-runtime-9.0 | grype | CVE-2026-72896 | libssl3 3.0.22-1~deb12u2 | HIGH | — |
+| dotnet-runtime-9.0 | grype | CVE-2026-72896 | openssl 3.0.22-1~deb12u2 | HIGH | — |
+| golang-1.24 | grype | CVE-2026-72896 | libssl3t64 3.5.4-1~deb13u2 | HIGH | — |
 
 ## Upstream tags
 
