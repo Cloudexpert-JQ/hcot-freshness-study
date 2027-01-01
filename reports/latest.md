@@ -1,25 +1,26 @@
-# Daily report — 2026-12-31
+# Daily report — 2027-01-01
 
-Study day 26.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
+Study day 27.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy / grype**
 
 ## Run health (last 24 h)
 
-- Rescans: 4 of 6 expected — **MISSING RUNS**
-  - 2026-12-30T18:42:26Z: 86694 findings, 0 scan errors; trivy DB 2026-12-30T13:14, grype DB 2026-12-30T06:20
-  - 2026-12-31T00:42:24Z: 86696 findings, 0 scan errors; trivy DB 2026-12-30T19:15, grype DB 2026-12-30T06:20
-  - 2026-12-31T04:42:11Z: 86749 findings, 0 scan errors; trivy DB 2026-12-31T01:11, grype DB 2026-12-30T06:20
-  - 2026-12-31T10:42:29Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
+- Rescans: 5 of 6 expected — OK
+  - 2026-12-31T18:42:14Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
+  - 2026-12-31T22:42:04Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
+  - 2027-01-01T02:42:09Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
+  - 2027-01-01T06:42:38Z: 87230 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2026-12-31T06:20
+  - 2027-01-01T10:42:24Z: 88014 findings, 0 scan errors; trivy DB 2026-12-31T07:08, grype DB 2027-01-01T06:21
 
 ## Findings on unchanged images
 
 | | day 0 | 24 h ago | now |
 |---|---|---|---|
-| all findings | 42060 / 24667 | 57876 / 28818 | 57937 / 29293 |
-| critical/high with fix | 1927 / 1580 | 4401 / 2882 | 4987 / 3090 |
-| in language packages | 776 / 1176 | 992 / 1617 | 1001 / 1634 |
+| all findings | 42060 / 24667 | 57937 / 29293 | 57937 / 30077 |
+| critical/high with fix | 1927 / 1580 | 4987 / 3090 | 4987 / 3090 |
+| in language packages | 776 / 1176 | 1001 / 1634 | 1001 / 1640 |
 
-- New since day 0: 16072 / 5770 (critical/high with fix: 1582 / 601)
-- New in last 24 h: 61 / 476; no longer reported: 0 / 1
+- New since day 0: 16072 / 6554 (critical/high with fix: 1582 / 601)
+- New in last 24 h: 0 / 784; no longer reported: 0 / 0
 
 ## Illustrative gate (no critical/high with a fix)
 
@@ -30,21 +31,21 @@ Study day 26.4 · 61 images pinned 2026-12-05 04:52 UTC · columns are **trivy /
 
 | image | scanner | id | package | sev | fix |
 |---|---|---|---|---|---|
-| ruby-3.4-slim | trivy | CVE-2026-162279 | debug 1.11.0 | CRITICAL | 1.11.2 |
-| ruby-3.4-slim | trivy | CVE-2026-162280 | debug 1.11.0 | CRITICAL | 1.11.2 |
-| ruby-3.4-slim | grype | GHSA-7r39-x8rp-x2hf | debug 1.11.0 | CRITICAL | 1.11.2 |
-| ruby-3.4-slim | grype | GHSA-wg5r-4h8f-3w25 | debug 1.11.0 | CRITICAL | 1.11.2 |
-| almalinux-9 | grype | CVE-2026-159452 | sqlite-libs 3.34.1-11.el9_8 | HIGH | — |
-| debian-13 | grype | CVE-2026-72896 | libssl3t64 3.5.9-1~deb13u1 | HIGH | — |
-| debian-13 | grype | CVE-2026-72896 | openssl-provider-legacy 3.5.9-1~deb13u1 | HIGH | — |
-| distroless-base | grype | CVE-2026-72896 | libssl3 3.0.20-1~deb12u2 | HIGH | — |
-| distroless-nodejs22 | grype | CVE-2026-72896 | libssl3 3.0.18-1~deb12u2 | HIGH | — |
-| distroless-python3 | grype | CVE-2026-72896 | libssl3 3.0.19-1~deb12u2 | HIGH | — |
-| dotnet-aspnet-8.0 | grype | CVE-2026-72896 | libssl3 3.0.22-1~deb12u2 | HIGH | — |
-| dotnet-aspnet-8.0 | grype | CVE-2026-72896 | openssl 3.0.22-1~deb12u2 | HIGH | — |
-| dotnet-runtime-9.0 | grype | CVE-2026-72896 | libssl3 3.0.22-1~deb12u2 | HIGH | — |
-| dotnet-runtime-9.0 | grype | CVE-2026-72896 | openssl 3.0.22-1~deb12u2 | HIGH | — |
-| golang-1.24 | grype | CVE-2026-72896 | libssl3t64 3.5.4-1~deb13u2 | HIGH | — |
+| almalinux-9 | grype | CVE-2026-133887 | openssl 1:3.5.9-1.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-133887 | openssl-fips-provider 1:3.5.9-1.el9_9 | MEDIUM | — |
+| almalinux-9 | grype | CVE-2026-133887 | openssl-libs 1:3.5.9-1.el9_9 | MEDIUM | — |
+| chainguard-node | grype | GHSA-69rp-mmxg-f33g | @isaacs/nonrecursive-glob-match 1.1.0 | MEDIUM | 1.1.11 |
+| chainguard-node | grype | GHSA-69rp-mmxg-f33g | minimatch 11.0.7 | MEDIUM | 11.0.23 |
+| mariadb-11.4 | grype | CVE-2026-107495 | libssl3t64 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-107495 | openssl 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-133887 | libssl3t64 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-133887 | openssl 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-136763 | libssl3t64 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-136763 | openssl 3.0.13-0ubuntu3.17 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-162305 | libsqlite3-0 3.45.1-1ubuntu2.11 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-162306 | libsqlite3-0 3.45.1-1ubuntu2.11 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-162307 | libsqlite3-0 3.45.1-1ubuntu2.11 | MEDIUM | — |
+| mariadb-11.4 | grype | CVE-2026-162312 | libsqlite3-0 3.45.1-1ubuntu2.11 | MEDIUM | — |
 
 ## Upstream tags
 
