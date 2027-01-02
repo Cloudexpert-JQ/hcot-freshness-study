@@ -122,3 +122,14 @@ scheduling delays.
   check (the same measures recomputed on the longer window, reported beside the
   primary numbers), never to replace primary numbers. Reason: fix the window
   before seeing the results, while the paper is drafted.
+
+- **2027-01-02 (added before the cutoff; results by group not yet examined).**
+  Per-group comparison. Each image belongs to one of the five groups marked in
+  `images.txt`: operating-system bases (12), language runtimes (16), servers and
+  applications (19), minimal/distroless (8), platform components (6). For each
+  group and scanner, report: day-0 passes, passes still true at the cutoff, time
+  until a day-0 pass stops being true, new findings per image, and the share in
+  language packages. Descriptive only: groups are small (6–19 images) and were
+  not sampled randomly, so no significance tests and no claims beyond these
+  images. Reason: the Methods text describes the image set by group, so results
+  should be reported the same way.
